@@ -2,11 +2,11 @@
 
 pkgs.stdenv.mkDerivation (finalAttrs: {
   pname = "mihomo";
-  version = "1.19.34";
+  version = "1.19.36";
 
   src = pkgs.fetchurl {
     url = "https://github.com/MetaCubeX/mihomo/releases/download/v${finalAttrs.version}/mihomo-linux-amd64-v${finalAttrs.version}.gz";
-    hash = "sha256-Ij+rh35Xlc54C6OZAuXwsRE8ElauJEpxYPEWXgF+nMw=";
+    hash = "sha256-BbPWDM/YKM5i9bcOHiTxW45M2jEuR5XYJ3XtPODA/88=";
   };
 
   nativeBuildInputs = [ pkgs.gzip ];
