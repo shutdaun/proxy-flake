@@ -2,11 +2,11 @@
 
 pkgs.stdenv.mkDerivation (finalAttrs: {
   pname = "xray";
-  version = "26.11.9";
+  version = "26.12.31";
 
   src = pkgs.fetchurl {
     url = "https://github.com/XTLS/Xray-core/releases/download/v${finalAttrs.version}/Xray-linux-64.zip";
-    hash = "sha256-tlH34dmWbuLBse4b+LUscncYJNMGXc6Wu8i8wZ7ZX4I=";
+    hash = "sha256-C7y4IGREWzusAU82dppe2wRQVyZIZjmAs3NIxOzStt0=";
   };
 
   nativeBuildInputs = [ pkgs.unzip ];
