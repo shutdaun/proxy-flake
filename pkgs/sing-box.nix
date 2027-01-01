@@ -2,11 +2,11 @@
 
 pkgs.stdenv.mkDerivation (finalAttrs: {
   pname = "sing-box";
-  version = "1.14.4";
+  version = "1.14.13";
 
   src = pkgs.fetchurl {
     url = "https://github.com/SagerNet/sing-box/releases/download/v${finalAttrs.version}/sing-box-${finalAttrs.version}-linux-amd64-glibc.tar.gz";
-    hash = "sha256-Ix5XwYN494CgjegyhEocqXFuF6e8+Clks1CETSQ8A6w=";
+    hash = "sha256-4lBAOaRDxZItDwq/0/afZv/B38qRfir/4b1tXMhrLGY=";
   };
 
   nativeBuildInputs = [ pkgs.autoPatchelfHook ];
